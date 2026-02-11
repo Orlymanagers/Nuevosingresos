@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Team Orly - Redirigiendo...</title>
+  <script>
+    const links = [
+      "https://chat.whatsapp.com/JNUmyUeOxfs7uC1wkxvi8B?mode=gi_t",
+      "https://chat.whatsapp.com/BhLlRfH72t3ApL6dkJwsxs?mode=gi_t",
+      "https://chat.whatsapp.com/KXI7pxgaYn4I0sXDczZRLt",
+      "https://chat.whatsapp.com/FaQnpoPm8U41cPTnVUwFwh?mode=gi_t",
+      "https://chat.whatsapp.com/D4qSliHepxsEVmCFHm7fZK?mode=gi_t"
+    ];
+
+    // Rotación cada 2 minutos
+    const rotationTime = 2 * 60 * 1000;
+
+    const now = new Date().getTime();
+    const index = Math.floor(now / rotationTime) % links.length;
+
+    window.location.replace(links[index]);
+  </script>
+</head>
+<body>
+  <p>Redirigiendo al grupo correcto del Team Orly 👑...</p>
+</body>
+</html>
